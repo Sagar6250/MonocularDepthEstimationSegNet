@@ -1,0 +1,8 @@
+# Ignore dataset directory
+dataset/
+
+# Ignore model_saves directory
+model_saves/
+
+# Ignore outputs file
+outputs
